@@ -1,0 +1,259 @@
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+.overview-page {
+  max-width: 720px;
+  padding-bottom: 4rem;
+}
+
+.content-page {
+  padding-top: 2rem;
+}
+
+.page h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  color: #14213d;
+}
+
+.page h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1.2rem;
+  color: #1b4f72;
+}
+
+.subtitle {
+  margin: 0 0 1.75rem;
+  color: #5c6b7a;
+  line-height: 1.5;
+}
+
+.explain-block {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+.explain-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.explain-block p {
+  margin: 0 0 0.75rem;
+  color: #334e68;
+  line-height: 1.55;
+}
+
+.explain-block p:last-child {
+  margin-bottom: 0;
+}
+
+.explain-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #334e68;
+  line-height: 1.55;
+}
+
+.explain-list li {
+  margin-bottom: 0.55rem;
+}
+
+.explain-list.numbered {
+  padding-left: 1.35rem;
+}
+
+.overview-page code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.88em;
+  background: #e8eef4;
+  color: #243b53;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.overview-page h3 {
+  margin: 1.1rem 0 0.4rem;
+  font-size: 1.05rem;
+  color: #243b53;
+}
+
+.callout {
+  margin-top: 0.85rem !important;
+  padding: 0.75rem 0.9rem;
+  background: #e3f0f7;
+  border-left: 4px solid #1b4f72;
+  border-radius: 0 6px 6px 0;
+  color: #243b53 !important;
+}
+
+.code-block {
+  margin: 0.5rem 0 0.85rem;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+  background: #1b2a3a;
+  color: #e8eef4;
+  border-radius: 8px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+/* --- Navbar --- */
+.navbar {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #d9e2ec;
+  backdrop-filter: blur(6px);
+}
+
+.navbar-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.navbar-brand {
+  margin: 0;
+  font-weight: 700;
+  color: #14213d;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.nav-link {
+  color: #486581;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.25rem 0.35rem;
+}
+
+.nav-link:hover {
+  color: #1b4f72;
+}
+
+.nav-link.active {
+  color: #1b4f72;
+  border-bottom: 2px solid #1b4f72;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar-user {
+  color: #627d98;
+  font-size: 0.9rem;
+}
+
+.logout-btn {
+  border: 1px solid #bcccdc;
+  background: #fff;
+  color: #243b53;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #f0f4f8;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.login-form label {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #243b53;
+}
+
+.login-form input {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #ffffff;
+  color: #243b53;
+}
+
+.login-form input:focus {
+  outline: 2px solid #1b4f72;
+  outline-offset: 1px;
+}
+
+.login-form button {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #1b4f72;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-form button:hover:not(:disabled) {
+  background: #163f5b;
+}
+
+.login-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.form-error {
+  margin: 0.75rem 0 0;
+  padding: 0.65rem 0.75rem;
+  border-radius: 6px;
+  background: #fde8e8;
+  color: #9b1c1c;
+  font-size: 0.95rem;
+}
+
+.hint {
+  margin-top: 1.5rem;
+  color: #627d98;
+  font-size: 0.95rem;
+}
+
+.hint a {
+  color: #1b4f72;
+  font-weight: 600;
+}
+
+.login-page .hint a {
+  margin: 0 0.15rem;
+}
+
+@media (max-width: 640px) {
+  .navbar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
