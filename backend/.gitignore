@@ -1,0 +1,9 @@
+# Dependencies — do not commit these (they are installed with npm install)
+node_modules/
+
+# Environment secrets — never commit real passwords or keys
+.env
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

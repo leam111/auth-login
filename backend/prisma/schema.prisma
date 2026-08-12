@@ -1,0 +1,22 @@
+// This file describes your database tables for Prisma.
+// Prisma uses it to create/update the real PostgreSQL tables.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  // Neon pooler URL is great for the app; direct URL is better for migrations
+  directUrl = env("DIRECT_URL")
+}
+
+// User table — stores accounts for login
+model User {
+  id        String   @id @default(cuid()) // unique id for each user
+  email     String   @unique              // must be unique (one account per email)
+  password  String                        // will store a HASHED password, never plain text
+  createdAt DateTime @default(now())      // when the account was created
+  updatedAt DateTime @updatedAt           // auto-updated when the row changes
+}
